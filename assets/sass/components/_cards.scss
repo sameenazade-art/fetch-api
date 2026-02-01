@@ -1,0 +1,87 @@
+.boxContainer{
+    width: 90%;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.box{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: calc((100% - 45px) / 4);
+    background: white;
+    border-radius: 10px;
+    padding: 20px;
+   
+}
+
+img{
+    width: 100%;
+    object-fit: cover;
+
+}
+
+span{
+    background: rgb(182, 154, 214);
+    border-radius: 30px;
+    padding: 10px;
+    width: fit-content;
+    color: purple;
+}
+
+.price-rating{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.price{
+    color: rgb(67, 4, 138);
+}
+
+.rating{
+    color: rgb(247, 247, 0);
+    font-weight: 700;
+    font-size: 18px;
+}
+
+
+
+
+@media (max-width:768px){
+    
+     .boxContainer{
+        display: flex;
+        align-items: center;
+     }
+
+     .box{
+        width: 48.7%;
+     }
+}
+
+@media (max-width:576px){
+    
+     .boxContainer{
+        display: flex;
+        flex-direction: column;
+     }
+
+     .box{
+        width: 100%;
+     }
+}
+
+
+@media (max-width:370px){
+    
+     .boxContainer{
+        display: flex;
+     }
+
+     .box{
+        width: 100%;
+     }
+}

@@ -1,0 +1,159 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+.header {
+  background-color: white;
+  margin: 30px;
+  padding: 20px;
+  border-radius: 8px;
+  width: 90%;
+  display: grid;
+  grid-template-columns: 1.5fr 1.5fr 8fr 1fr;
+  gap: 10px;
+  margin: 0 auto;
+  margin-bottom: 20px;
+}
+
+input {
+  padding: 12px 26px;
+  border-radius: 8px;
+  width: 100%;
+  border: 1px solid grey;
+}
+
+h1, .learn {
+  color: white;
+  text-align: center;
+  margin: 40px;
+}
+
+h1 {
+  font-size: 60px;
+}
+
+.learn {
+  font-size: 18px;
+}
+
+@media (max-width: 576px) {
+  .header {
+    display: grid;
+    grid-template-columns: 1.5fr 1.5fr;
+  }
+}
+@media (max-width: 370px) {
+  h1 {
+    font-size: 40px;
+  }
+}
+button {
+  color: white;
+  border-radius: 8px;
+  padding: 12px 26px;
+  border: none;
+}
+
+.load {
+  background: #667eea;
+}
+
+.clear {
+  background: grey;
+}
+
+.search {
+  background: green;
+}
+
+.boxContainer {
+  width: 90%;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.box {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: calc((100% - 45px) / 4);
+  background: white;
+  border-radius: 10px;
+  padding: 20px;
+}
+
+img {
+  width: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+
+span {
+  background: rgb(182, 154, 214);
+  border-radius: 30px;
+  padding: 10px;
+  width: -moz-fit-content;
+  width: fit-content;
+  color: purple;
+}
+
+.price-rating {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.price {
+  color: rgb(67, 4, 138);
+}
+
+.rating {
+  color: rgb(247, 247, 0);
+  font-weight: 700;
+  font-size: 18px;
+}
+
+@media (max-width: 768px) {
+  .boxContainer {
+    display: flex;
+    align-items: center;
+  }
+  .box {
+    width: 48.7%;
+  }
+}
+@media (max-width: 576px) {
+  .boxContainer {
+    display: flex;
+    flex-direction: column;
+  }
+  .box {
+    width: 100%;
+  }
+}
+@media (max-width: 370px) {
+  .boxContainer {
+    display: flex;
+  }
+  .box {
+    width: 100%;
+  }
+}
+.result {
+  width: 90%;
+  margin: auto;
+  background-color: #fff;
+  border-radius: 8px;
+  padding: 8px 0;
+  display: flex;
+  justify-content: center;
+  margin-bottom: 20px;
+}/*# sourceMappingURL=style.css.map */
